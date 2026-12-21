@@ -1,5 +1,5 @@
 {% set name = "modelbase" %}
-{% set version = "1.59.28" %}
+{% set version = "1.59.29" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: eaa8a9107b421e53ca2ed9ffd24e9a65e550a393c402909715c131ba4c3f2f1e
+  sha256: 5ca9219fe66d354807e4cdbd35c8979111ce3d68de05969cf7424930c3305468
 
 build:
   number: 0
